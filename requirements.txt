@@ -1,0 +1,14 @@
+streamlit>=1.32.0
+pandas>=2.0.0
+plotly>=5.18.0
+vaderSentiment>=3.3.2
+networkx>=3.2.0
+pyvis>=0.3.2
+wordcloud>=1.9.3
+folium>=0.15.1
+streamlit-folium>=0.18.0
+faker>=24.0.0
+matplotlib>=3.8.0
+numpy>=1.26.0
+Pillow>=10.0.0
+pytrends>=4.9.2
